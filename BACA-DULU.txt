@@ -1,0 +1,44 @@
+PINJAMASET - APLIKASI PEMINJAMAN ASET PERUSAHAAN · KELOMPOK 13
+Laravel 12 · MySQL (Laragon) · Bootstrap 5
+================================================================
+
+ISI FOLDER
+  web-pinjam-aset\   kode web lengkap (termasuk folder vendor dan .env)
+  database-mysql\
+    peminjaman_aset.sql          data awal: 2 akun + 30 aset perusahaan
+    peminjaman_aset_contoh.sql   data awal + contoh peminjaman untuk demo
+  _cadangan-asli\           cadangan versi-versi lama (Alat Lab, Inventaris Kantor)
+
+YANG DIBUTUHKAN
+  Laragon dengan PHP 8.2 atau lebih baru dan MySQL.
+
+CARA PAKAI (3 langkah)
+  1. Buka Laragon, klik "Start All".
+  2. Masuk folder web-pinjam-aset, klik dua kali
+     1-PASANG-DATABASE.bat  lalu pilih 1 atau 2.
+       (Cara manual: Laragon > Database (HeidiSQL) > File > Run SQL file >
+        pilih salah satu file di folder database-mysql.
+        Database "peminjaman_aset" dibuat otomatis.)
+  3. Klik dua kali  2-JALANKAN-WEB.bat
+     Browser terbuka di http://localhost:8000
+     Biarkan jendela hitamnya terbuka selama web dipakai.
+
+AKUN UNTUK MASUK
+  Admin    : Admin1  · password Admin
+  Karyawan : Victor  · password Karyawan1
+  (username boleh huruf kecil, password harus persis)
+  Akun karyawan lain dibuat Admin lewat menu Pengguna.
+
+MEMBUKA DARI HP
+  HP dan laptop harus di Wi-Fi yang sama. Ketik alamat IPv4 laptop
+  yang tampil di jendela 2-JALANKAN-WEB, misalnya http://192.168.1.10:8000
+  Bila tidak bisa, izinkan "PHP" di Windows Firewall (Private network).
+
+BILA MUNCUL MASALAH
+  - "SQLSTATE[HY000] [2002]"      : MySQL belum berjalan. Klik Start All di Laragon.
+  - "Unknown database"            : jalankan 1-PASANG-DATABASE.bat dulu.
+  - "Access denied for user root" : isi DB_PASSWORD di file .env.
+  - php.exe tidak ditemukan       : Laragon > klik kanan > Tools > Path > Add Laragon to Path.
+  - Tampilan lama / tidak berubah : tekan Ctrl+F5 di browser.
+
+Menjalankan pengujian otomatis (opsional):  php artisan test
