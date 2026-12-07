@@ -12,19 +12,19 @@ Laravel 12 · PHP 8.2 · MySQL · Bootstrap 5 · Proyek UAS Literasi AI, Kelompo
 
 | Halaman masuk | Dashboard Admin |
 |---|---|
-| ![Halaman masuk](docs/preview/01-masuk.png) | ![Dashboard Admin](docs/preview/02-dashboard-admin.png) |
+| ![Halaman masuk](Preview/01-masuk.png) | ![Dashboard Admin](Preview/02-dashboard-admin.png) |
 
 | Daftar aset | Detail aset + jadwal |
 |---|---|
-| ![Daftar aset](docs/preview/03-daftar-aset.png) | ![Detail aset](docs/preview/04-detail-aset.png) |
+| ![Daftar aset](Preview/03-daftar-aset.png) | ![Detail aset](Preview/04-detail-aset.png) |
 
 | Formulir pinjam (Karyawan) | Beranda Karyawan |
 |---|---|
-| ![Formulir pinjam](docs/preview/05-pinjam-aset.png) | ![Beranda Karyawan](docs/preview/06-beranda-karyawan.png) |
+| ![Formulir pinjam](Preview/05-pinjam-aset.png) | ![Beranda Karyawan](Preview/06-beranda-karyawan.png) |
 
 | Data peminjaman & laporan (Admin) | Tampilan di HP |
 |---|---|
-| ![Data peminjaman](docs/preview/07-data-peminjaman.png) | ![Tampilan HP](docs/preview/08-tampilan-hp.png) |
+| ![Data peminjaman](Preview/07-data-peminjaman.png) | ![Tampilan HP](Preview/08-tampilan-hp.png) |
 
 ---
 
@@ -153,7 +153,7 @@ Panduan lebih rinci ada di [`web-pinjam-aset/README.md`](web-pinjam-aset/README.
 
 ```
 ├── database-mysql/          file SQL siap import (data awal & data contoh)
-├── docs/preview/            gambar preview di README ini
+├── Preview/                 gambar preview di README ini
 └── web-pinjam-aset/         aplikasi Laravel
     ├── app/Models/          Pengguna, Aset, Peminjaman (cek bentrok jadwal di Aset::bentrokDengan)
     ├── app/Http/Controllers Auth, Dashboard, Aset, Peminjaman, Pengguna
